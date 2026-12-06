@@ -6,6 +6,8 @@ in the API and a responsive frontend prototype.
 
 ## Project status
 
+The completed backend implementation is on the `fix/create-book` branch.
+
 ### Backend API
 
 - Book CRUD endpoints use PostgreSQL and UUID book IDs.
@@ -18,6 +20,8 @@ in the API and a responsive frontend prototype.
 - Database schema changes are managed with manual `migrate` commands.
 
 ### Frontend
+
+The frontend repository is [Sylvester009/erastos-frontend](https://github.com/Sylvester009/erastos-frontend).
 
 The Next.js app provides a responsive library UI, sample book covers and
 details, and designed add/edit, sign-up, and login pages. These pages are
